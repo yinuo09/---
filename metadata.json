@@ -1,0 +1,5 @@
+{
+  "name": "Golden Christmas Tree 3D",
+  "description": "A luxurious, interactive 3D Christmas tree built with geometric spheres and cubes using Three.js and React.",
+  "requestFramePermissions": []
+}
